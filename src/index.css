@@ -1,0 +1,122 @@
+body{
+    background-color: rgba(15, 13, 13, 0.922);
+}
+
+.to-do-list{
+        font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.to-do-list h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 45px;
+    color: #fff;
+    
+}
+
+.to-do-list input{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-left: 10px;
+    width: 300px;
+    height: 35px;
+    border-radius: 5px;
+}
+
+.logout-button{
+    display: flex;
+    align-self: flex-end;
+    text-align: center;
+    height: 35px;
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.add-button{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: bold;
+    margin-left: 20px;
+    width: 50px;
+    height: 30px;
+    background-color: rgba(0, 255, 0, 0.689);
+    color: #fff;
+    font-size: 15px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.to-do-list ol{
+    list-style: none;
+    padding: 0;
+
+}
+
+.to-do-list li{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #ffffff;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.to-do-list li:first-child{
+    margin-top: 0px;
+}
+
+.text {
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+}
+
+.delete-button{
+    margin-left: 20px;
+    width: 60px;
+    height: 30px;
+    font-weight: bold;
+    color: #fff;
+    background-color: red;
+    border-radius: 5px;
+    border: none;
+
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-size: 15px;
+}
+
+
+.move-buttons{
+    margin-left: 50px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.up-button{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-size: 15px;
+    border: none;
+    margin-left: 10px;
+        cursor: pointer;
+}
+
+.down-button{
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 15px;
+    margin-top: 15px;
+     border: none;
+    margin-left: 10px;
+    cursor: pointer;
+}
